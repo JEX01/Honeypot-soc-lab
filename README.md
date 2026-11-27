@@ -422,5 +422,3 @@ This lab is for authorised, local testing only. The honeypot and every attacker 
     ├── 50-cloud-init.yaml
     └── win11-auditpol.ps1
 ```
-
-Before committing, remove any password fields from `opencanary.conf` and do not commit default Wazuh credentials or any real account details.
